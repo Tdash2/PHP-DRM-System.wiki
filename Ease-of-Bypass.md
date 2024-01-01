@@ -1,0 +1,4 @@
+**Ease of Bypass:**
+* Like any DRM system there are bypasses. The 2 big ones I see is removing the DRM section from the code. The other is immatating the webserver. Bolth of thease take technial knowledge. 
+* Assuming that you did not obscate any of the program it is quite simple to change eather the url of the server or remove the methiod compleatly.
+* To prefrom a webserver imatanation attack there are 2 ways. The simple one is for an attacker to host there own dns server with a reccord that would point your drm sub domain to there server ip running the same code as this is an opensorce project. To prevent this you could hardcode the ip of the DRM server but that can be bypassed easy by decompiling the code. The best way to prevent against this is just to obvcate your code to make it hard to change any values.
